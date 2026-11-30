@@ -1,5 +1,5 @@
 /* GENERADO por tools/sync.js — no editar a mano */
-self.SW_VERSION = "63b6571dfd";
+self.SW_VERSION = "40c38243ea";
 self.SW_FILES = [
   "./",
   "content/manifest.js",

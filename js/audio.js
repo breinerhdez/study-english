@@ -28,9 +28,23 @@
   if (can) { loadVoices(); speechSynthesis.addEventListener ? speechSynthesis.addEventListener("voiceschanged", loadVoices) : (speechSynthesis.onvoiceschanged = loadVoices); }
 
   /* Dice un texto una vez. Resuelve cuando termina (o falla: nunca se queda colgado). */
+  /* Limpia el texto para la voz: sin leer guiones, rayas bajas (___), barras ni símbolos. Los huecos y separadores se vuelven una pausa. */
+  function forSpeech(t) {
+    return String(t)
+      .replace(/[\u2060\u200B\u00AD]/g, "").replace(/\u00A0/g, " ")
+      .replace(/_{2,}/g, ", ")                       // hueco de ejercicio: ___
+      .replace(/\s*[–—―]\s*/g, ", ")                 // rayas largas: go – went – gone
+      .replace(/\s+-\s+/g, ", ")                      // guion suelto entre palabras
+      .replace(/\s*[\/|→⇒=+~]\s*/g, ", ")            // barras y flechas: was/were, A → B
+      .replace(/[*`#^<>\[\]{}\\]/g, "")              // restos de formato
+      .replace(/,(\s*,)+/g, ",").replace(/\s+,/g, ",").replace(/,\s*([.!?])/g, "$1").replace(/\s{2,}/g, " ")
+      .replace(/^[,\s]+/, "").trim();
+  }
+
   function say(text, rate) {
+    text = forSpeech(text);
     return new Promise(resolve => {
-      if (!can) return resolve(false);
+      if (!can || !text) return resolve(false);
       const u = new SpeechSynthesisUtterance(text);
       u.lang = (voice && voice.lang) || "en-US"; if (voice) u.voice = voice;
       u.rate = rate || App.store.setting("rate") || 0.9;
