@@ -282,3 +282,9 @@ input[type="range"] { width: 100%; accent-color: var(--accent); min-height: var(
   .stepper a { display: flex; width: 100%; white-space: normal; border-radius: var(--r-md); padding: .55rem .8rem; }
   .stepper a[aria-current="step"] { box-shadow: var(--shadow); }
 }
+
+/* Tablas de verbos: las columnas de las tres formas, IPA y pronunciación adaptada no se parten en varias líneas */
+.table-wrap.verbs td:nth-child(2), .table-wrap.verbs td:nth-child(3), .table-wrap.verbs td:nth-child(4) { white-space: nowrap; }
+.table-wrap.verbs td:nth-child(1) { width: 2.5rem; }
+.table-wrap.verbs td:nth-child(5) { min-width: 11rem; }
+.table-wrap.verbs td:nth-child(6) { min-width: 15rem; }

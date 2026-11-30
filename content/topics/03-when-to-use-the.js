@@ -48,7 +48,7 @@ App.defineTopic({
     "united": ["juˈnaɪtəd", "unido"],
     "states": ["steɪts", "estados"],
     "umbrella": ["ʌmˈbrɛlə", "paraguas"],
-    "university": ["ˌjuːnəˈvɝːsəti", "universidad"],
+    "university": ["ˌjuːnəˈvɝsəti", "universidad"],
     "honest": ["ˈɑːnəst", "honesto"],
     "hour": ["ˈaʊɚ", "hora"],
     "engineer": ["ˌɛndʒəˈnɪr", "ingeniero/a"],
@@ -56,7 +56,7 @@ App.defineTopic({
     "concert": ["ˈkɑːnsɚt", "concierto"],
     "vacation": ["veɪˈkeɪʃən", "vacaciones"],
     "manager": ["ˈmænɪdʒɚ", "gerente"],
-    "nurse": ["nɝːs", "enfermero/a"],
+    "nurse": ["nɝs", "enfermero/a"],
     "importance": ["ɪmˈpɔːrtns", "importancia"],
     "education": ["ˌɛdʒuˈkeɪʃən", "educación"],
     "vocabulary": ["voʊˈkæbjəlɛri", "vocabulario"],
@@ -65,7 +65,7 @@ App.defineTopic({
     "general": ["ˈdʒɛnrəl", "general"],
     "section": ["ˈsɛkʃən", "sección"],
     "exam": ["ɪɡˈzæm", "examen"],
-    "homework": ["ˈhoʊmwɝːk", "tarea"],
+    "homework": ["ˈhoʊmwɝk", "tarea"],
     "pizza": ["ˈpiːtsə", "pizza"],
     "tennis": ["ˈtɛnɪs", "tenis"],
     "soccer": ["ˈsɑːkɚ", "fútbol"],
@@ -284,14 +284,14 @@ App.defineTopic({
         { type: "p", es: "Para quien lo dice como “de” o “di”: **the** lleva el sonido **/ð/**. Pon la **lengua entre los dientes** y deja salir el aire **con vibración** (como si zumbara). Además **cambia según la palabra que sigue**. Toca cada palabra para escucharla." },
         { type: "table", head: ["Si la siguiente palabra empieza con…", "THE suena…", "Ejemplos"], rows: [
           ["sonido de **consonante**", "`/ðə/` (“dë”, rápido y corto)", "{{the book}} `/ðə bʊk/` · {{the teacher}} `/ðə ˈtiːtʃɚ/`"],
-          ["sonido de **vocal**", "`/ði/` (“dii”)", "{{the apple}} `/ði ˈæpəl/` · {{the idea}} `/ði aɪˈdiə/` · {{the hour}} `/ði ˈaʊɚ/`"]] },
+          ["sonido de **vocal**", "`/ði/` (“dii”)", "{{the apple}} `/ði ˈæpəl/` · {{the idea}} `/ði aɪˈdiːə/` · {{the hour}} `/ði ˈaʊɚ/`"]] },
         { type: "callout", kind: "warn", title: "Ojo: importa el sonido, no la letra", es: "**Hour** empieza con *h* pero suena a vocal: por eso *the hour* `/ði/`. Y **university** empieza con *u* pero suena “yu” (consonante): *the university* `/ðə/`." },
         { type: "pron", title: "El sonido /ð/", groups: [
           { sym: "/ð/", name: "lengua entre los dientes + vibración", tip: "No es *d*. Pon la lengua **entre los dientes** y haz vibrar la voz. ✗ no “de”, no “di”.", words: ["the", "this", "that", "they", "them", "there", "these", "those", "then", "mother", "brother", "other"] }] },
         { type: "pron", title: "THE delante de consonante: /ðə/", groups: [
-          { sym: "/ðə/", name: "the + consonante", tip: "Corto y relajado: “dë”. La *e* es una vocal muy débil.", words: [{ w: "the book", ipa: "ðə bʊk" }, { w: "the teacher", ipa: "ðə ˈtiːtʃɚ" }, { w: "the house", ipa: "ðə haʊs" }, { w: "the window", ipa: "ðə ˈwɪndoʊ" }, { w: "the university", ipa: "ðə ˌjuːnəˈvɝːsəti" }, { w: "the one", ipa: "ðə wʌn" }] }] },
+          { sym: "/ðə/", name: "the + consonante", tip: "Corto y relajado: “dë”. La *e* es una vocal muy débil.", words: [{ w: "the book", ipa: "ðə bʊk" }, { w: "the teacher", ipa: "ðə ˈtiːtʃɚ" }, { w: "the house", ipa: "ðə haʊs" }, { w: "the window", ipa: "ðə ˈwɪndoʊ" }, { w: "the university", ipa: "ðə ˌjuːnəˈvɝsəti" }, { w: "the one", ipa: "ðə wʌn" }] }] },
         { type: "pron", title: "THE delante de vocal: /ði/", groups: [
-          { sym: "/ði/", name: "the + vocal", tip: "Más largo: “dii”. Se une suave a la vocal siguiente.", words: [{ w: "the apple", ipa: "ði ˈæpəl" }, { w: "the idea", ipa: "ði aɪˈdiə" }, { w: "the hour", ipa: "ði ˈaʊɚ" }, { w: "the egg", ipa: "ði ɛɡ" }, { w: "the end", ipa: "ði ɛnd" }, { w: "the umbrella", ipa: "ði ʌmˈbrɛlə" }, { w: "the honest man", ipa: "ði ˈɑːnəst mæn" }] }] },
+          { sym: "/ði/", name: "the + vocal", tip: "Más largo: “dii”. Se une suave a la vocal siguiente.", words: [{ w: "the apple", ipa: "ði ˈæpəl" }, { w: "the idea", ipa: "ði aɪˈdiːə" }, { w: "the hour", ipa: "ði ˈaʊɚ" }, { w: "the egg", ipa: "ði ɛɡ" }, { w: "the end", ipa: "ði ɛnd" }, { w: "the umbrella", ipa: "ði ʌmˈbrɛlə" }, { w: "the honest man", ipa: "ði ˈɑːnəst mæn" }] }] },
         { type: "callout", kind: "tip", title: "Ritmo natural", es: "En una frase real, **the no se acentúa**: *the* y la palabra siguiente suenan como **una sola unidad**: {{the book}} casi como “dë-BUK”. Intenta decirlo **sin pausa** entre las dos." }
       ]
     },

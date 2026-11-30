@@ -29,7 +29,7 @@
     return el(`<div class="callout ${b.kind || "note"}"><div class="c-ic">${ic}</div><div>${b.title ? `<h3>${esc(b.title)}</h3>` : ""}${rich(b.es, ctx)}</div></div>`);
   };
 
-  R.table = (b, ctx) => el(`<div class="table-wrap"><table>${b.title ? `<caption>${esc(b.title)}</caption>` : ""}
+  R.table = (b, ctx) => el(`<div class="table-wrap${b.cls ? " " + esc(b.cls) : ""}"><table>${b.title ? `<caption>${esc(b.title)}</caption>` : ""}
     ${b.head ? `<thead><tr>${b.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead>` : ""}
     <tbody>${b.rows.map(r => `<tr>${r.map(c => `<td>${inline(c, ctx)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
 
